@@ -43,7 +43,7 @@ Este é um projeto de uma aplicação web de pizzaria desenvolvida com Next.js, 
 
 1. Clone o repositório
 ```bash
-git clone https://github.com/seu-usuario/projeto-pizza.git
+git clone https://github.com/idhelsi/projeto-pizza.git
 cd projeto-pizza
 ```
 
